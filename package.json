@@ -1,0 +1,59 @@
+{
+  "name": "@papurion/mcp-scan",
+  "version": "0.1.0",
+  "description": "Scan developer machine MCP server configurations for security risks (secrets, prompt injection, over-permission, shadow MCP).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Donghyun Lee <145419051+hack3rsolution@users.noreply.github.com>",
+  "homepage": "https://papurion.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hack3rsolution/papurion-mcp-scan.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "scanner",
+    "cli",
+    "papurion"
+  ],
+  "bin": {
+    "papurion-mcp-scan": "./dist/index.cjs"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.cjs",
+    "typecheck": "tsc --noEmit",
+    "scan": "node dist/index.cjs"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3"
+  }
+}

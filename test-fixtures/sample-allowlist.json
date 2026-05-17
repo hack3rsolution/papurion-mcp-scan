@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "org_name": "Acme Corp",
+  "allowed_servers": [
+    { "package": "@modelcontextprotocol/server-memory" },
+    { "package": "@modelcontextprotocol/server-filesystem" }
+  ],
+  "updated_at": "2026-05-18T00:00:00Z"
+}
