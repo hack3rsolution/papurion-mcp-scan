@@ -1,22 +1,37 @@
 {
-  "name": "@papurion/mcp-scan",
+  "name": "papurion-mcp-scan",
   "version": "0.1.0",
-  "description": "Scan developer machine MCP server configurations for security risks (secrets, prompt injection, over-permission, shadow MCP).",
+  "description": "Scan developer machine MCP server configurations for security risks (secrets, prompt injection, over-permission, tool poisoning, shadow MCP). Works with Claude Code, Claude Desktop, Cursor, VS Code, Windsurf.",
   "type": "module",
   "license": "MIT",
   "author": "Donghyun Lee <145419051+hack3rsolution@users.noreply.github.com>",
-  "homepage": "https://papurion.com",
+  "homepage": "https://github.com/hack3rsolution/papurion-mcp-scan#readme",
+  "bugs": {
+    "url": "https://github.com/hack3rsolution/papurion-mcp-scan/issues"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/hack3rsolution/papurion-mcp-scan.git"
+    "url": "git+https://github.com/hack3rsolution/papurion-mcp-scan.git"
   },
   "keywords": [
     "mcp",
     "model-context-protocol",
     "security",
     "scanner",
+    "ai-agent",
+    "vulnerability",
+    "vulnerability-scanner",
+    "claude",
+    "claude-code",
+    "claude-desktop",
+    "cursor",
+    "vscode",
+    "windsurf",
+    "prompt-injection",
+    "tool-poisoning",
     "cli",
-    "papurion"
+    "papurion",
+    "devsecops"
   ],
   "bin": {
     "papurion-mcp-scan": "./dist/index.cjs"
@@ -38,6 +53,10 @@
   ],
   "engines": {
     "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
     "build": "tsup",

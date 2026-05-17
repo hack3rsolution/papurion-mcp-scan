@@ -1,7 +1,7 @@
-# @papurion/mcp-scan
+# papurion-mcp-scan
 
 > 개발자 머신의 MCP(Model Context Protocol) 서버 설정을 정적/동적 분석하여 보안 위협을 탐지하는 CLI.
-> 한 줄 실행: `npx @papurion/mcp-scan`
+> 한 줄 실행: `npx papurion-mcp-scan`
 
 ## 무엇을 검사하나요?
 
@@ -18,10 +18,10 @@
 
 ```bash
 # 한 번에 실행 (권장)
-npx @papurion/mcp-scan
+npx papurion-mcp-scan
 
 # 전역 설치
-npm install -g @papurion/mcp-scan
+npm install -g papurion-mcp-scan
 papurion-mcp-scan
 ```
 
@@ -122,7 +122,7 @@ papurion-mcp-scan --upload --api-key pak_xxxx
 ## CI 통합 예시 (GitHub Actions)
 
 ```yaml
-- run: npx @papurion/mcp-scan --fail-on high --output sarif -f mcp-scan.sarif
+- run: npx papurion-mcp-scan --fail-on high --output sarif -f mcp-scan.sarif
 - uses: github/codeql-action/upload-sarif@v3
   with:
     sarif_file: mcp-scan.sarif
